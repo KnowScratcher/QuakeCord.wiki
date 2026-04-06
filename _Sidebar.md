@@ -10,3 +10,4 @@
     - [6. Complete Settings](./6.-Complete-Settings)
     - [7. Upload to the Board](./7.-Upload-to-the-Board)
     - [8. Data Server](./8.-Data-Server)
+    - [9. Upadate Server URL](./9.-Upadate-Server-URL)
